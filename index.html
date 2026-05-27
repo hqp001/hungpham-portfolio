@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hung Pham | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#hero">HP</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="particles"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Hung Pham</h1>
+      <div class="hero-tagline">
+        <span class="static">I build&nbsp;</span>
+        <span class="typed-wrapper">
+          <span class="typed" id="typed"></span>
+          <span class="cursor">|</span>
+        </span>
+      </div>
+      <p class="hero-sub">Full-Stack Developer &amp; CS Researcher at Bucknell University</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label reveal">About</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">Researcher.<br/>Builder.<br/>Teacher.</h2>
+          <p>I'm a Computer Science &amp; Engineering student at <strong>Bucknell University</strong> with a passion for applying AI, optimization, and formal methods to hard real-world problems.</p>
+          <p>My research spans adversarial ML, 3D mesh compression, EEG signal analysis, and formal program logic. Outside the lab, I've tutored 100+ students in CS, Calculus, and Physics.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num" data-target="100">0</span><span>+</span>
+              <span class="stat-label">Students Tutored</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="4">0</span>
+              <span class="stat-label">Research Projects</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="card-glow"></div>
+          <div class="about-photo-wrap">
+            <img src="photo.jpeg" alt="Hung Pham" class="about-photo" />
+          </div>
+          <div class="info-block">
+            <div class="info-row"><span class="info-key">Degree</span><span class="info-val">B.S. CS &amp; Engineering</span></div>
+            <div class="info-row"><span class="info-key">Minor</span><span class="info-val">Mathematics</span></div>
+            <div class="info-row"><span class="info-key">School</span><span class="info-val">Bucknell University</span></div>
+            <div class="info-row"><span class="info-key">Focus</span><span class="info-val">AI / ML / Systems</span></div>
+            <div class="info-row"><span class="info-key">Email</span><span class="info-val"><a href="mailto:hello@hung-quoc-pham.com">hello@hung-quoc-pham.com</a></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Skills</div>
+      <h2 class="section-title reveal">Tech Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-category reveal">
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">C/C++</span>
+            <span class="tag">SQL</span>
+            <span class="tag">R</span>
+            <span class="tag">Bash</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>Frameworks &amp; Libraries</h3>
+          <div class="skill-tags">
+            <span class="tag">PyTorch</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Matplotlib</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="skill-tags">
+            <span class="tag">AWS (EC2, S3, CloudFront)</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Git</span>
+            <span class="tag">Gurobi</span>
+            <span class="tag">OpenAI SDK</span>
+            <span class="tag">CMake</span>
+            <span class="tag">Jupyter</span>
+          </div>
+        </div>
+        <div class="skill-category reveal">
+          <h3>Research Areas</h3>
+          <div class="skill-tags">
+            <span class="tag">Deep Learning</span>
+            <span class="tag">Optimization (MILP)</span>
+            <span class="tag">Formal Methods</span>
+            <span class="tag">3D Geometry</span>
+            <span class="tag">Signal Processing</span>
+            <span class="tag">Multi-Agent AI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-label reveal">Experience</div>
+      <h2 class="section-title reveal">What I've Done</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Sep 2025 – Present</div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <h3>Honors Thesis Researcher</h3>
+              <span class="tl-org">Bucknell University</span>
+            </div>
+            <p>Studying Guarded Kleene Algebra with Tests (GKAT), a formal system for modeling program logic and control flow with applications in autonomous systems and AI agents.</p>
+            <div class="tl-tags">
+              <span class="tag tag-sm">Formal Methods</span>
+              <span class="tag tag-sm">GKAT</span>
+              <span class="tag tag-sm">Program Logic</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jan 2025 – Present</div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <h3>Mesh Compression Researcher</h3>
+              <span class="tl-org">Bucknell University</span>
+            </div>
+            <p>Investigating hierarchical multigrid methods for 3D mesh compression with adaptive basis optimization. Implemented prototype in PyTorch + C++ integrating CGAL for geometric processing.</p>
+            <div class="tl-tags">
+              <span class="tag tag-sm">PyTorch</span>
+              <span class="tag tag-sm">C++</span>
+              <span class="tag tag-sm">CGAL</span>
+              <span class="tag tag-sm">3D Geometry</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">May 2024 – Present</div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <h3>Undergraduate Research Student</h3>
+              <span class="tl-org">Bucknell University</span>
+            </div>
+            <p>Developed MILP models for adversarial neural network verification. Led a team of 3 to build reproducible deep learning &amp; optimization workflows. Deployed on HPC cluster, reducing experiment time by 30%.</p>
+            <div class="tl-tags">
+              <span class="tag tag-sm">MILP</span>
+              <span class="tag tag-sm">Gurobi</span>
+              <span class="tag tag-sm">AWS Bedrock</span>
+              <span class="tag tag-sm">HPC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Aug 2023 – Present</div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <h3>Undergraduate Teaching Assistant</h3>
+              <span class="tl-org">Bucknell University</span>
+            </div>
+            <p>Tutored 100+ students across CS, Calculus, and Physics. Led weekly study groups for CSCI203/204, Calculus I–III, and Physics 201/202. Mentored new tutors on pedagogy.</p>
+            <div class="tl-tags">
+              <span class="tag tag-sm">Teaching</span>
+              <span class="tag tag-sm">CS</span>
+              <span class="tag tag-sm">Mathematics</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Jun 2023 – Aug 2023</div>
+          <div class="timeline-card">
+            <div class="tl-header">
+              <h3>EEG Analysis Researcher</h3>
+              <span class="tl-org">Bucknell University</span>
+            </div>
+            <p>Analyzed deep learning algorithms on EEG brain-signal data to detect and mitigate gender bias. Preprocessed datasets with Pandas/NumPy and reproduced PyTorch models from prior research.</p>
+            <div class="tl-tags">
+              <span class="tag tag-sm">PyTorch</span>
+              <span class="tag tag-sm">EEG</span>
+              <span class="tag tag-sm">Bias Mitigation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal">Projects</div>
+      <h2 class="section-title reveal">Things I've Built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-number">01</div>
+          <h3>Adversarial NN Verification</h3>
+          <p>MILP-based framework for formally verifying neural network robustness under adversarial perturbations. Integrated Gurobi heuristics to significantly reduce solve time on benchmark instances.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">MILP</span>
+            <span class="tag tag-sm">Gurobi</span>
+            <span class="tag tag-sm">PyTorch</span>
+            <span class="tag tag-sm">Python</span>
+          </div>
+          <a href="https://github.com/hqp001" class="project-link" target="_blank" rel="noopener">
+            View on GitHub <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-number">02</div>
+          <h3>Astrio AI Website Builder</h3>
+          <p>An AI-driven website generator using multi-agent coordination and static code analysis. FastAPI backend deployed on AWS (S3, EC2, CloudFront) for scalable build workflows.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">FastAPI</span>
+            <span class="tag tag-sm">Multi-Agent AI</span>
+            <span class="tag tag-sm">AWS</span>
+            <span class="tag tag-sm">Python</span>
+          </div>
+          <a href="https://github.com/hqp001" class="project-link" target="_blank" rel="noopener">
+            View on GitHub <span class="arrow">→</span>
+          </a>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-glow"></div>
+          <div class="project-number">03</div>
+          <h3>3D Mesh Compression</h3>
+          <p>Hierarchical multigrid methods for 3D mesh compression with adaptive basis optimization. Evaluation pipeline using Chamfer distance for reconstruction quality assessment.</p>
+          <div class="project-tags">
+            <span class="tag tag-sm">C++</span>
+            <span class="tag tag-sm">PyTorch</span>
+            <span class="tag tag-sm">CGAL</span>
+            <span class="tag tag-sm">3D Geometry</span>
+          </div>
+          <a href="https://github.com/hqp001" class="project-link" target="_blank" rel="noopener">
+            View on GitHub <span class="arrow">→</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <div class="section-label reveal">Contact</div>
+      <h2 class="section-title reveal">Let's Work Together</h2>
+      <p class="contact-sub reveal">I'm always open to research collaborations, internship opportunities, and interesting projects.</p>
+      <div class="contact-links reveal">
+        <a href="mailto:hello@hung-quoc-pham.com" class="contact-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          hello@hung-quoc-pham.com
+        </a>
+        <a href="https://github.com/hqp001" target="_blank" rel="noopener" class="contact-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          github.com/hqp001
+        </a>
+        <a href="https://linkedin.com/in/hung-quoc-pham" target="_blank" rel="noopener" class="contact-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          linkedin.com/in/hung-quoc-pham
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>Designed &amp; built by <strong>Hung Pham</strong> 2026</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
